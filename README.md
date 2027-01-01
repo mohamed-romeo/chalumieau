@@ -4,6 +4,14 @@ The electronic menu for Chalumieau (شاليمو), a juice and dessert place: on
 
 Live: https://chalumieau.pages.dev - no-cart version: https://chalumieau-readonly.pages.dev
 
+## Screenshots
+
+![The menu at desktop width](screenshots/menu-desktop.png)
+
+![The menu at phone width](screenshots/menu-mobile.png)
+
+Both are the live menu at https://chalumieau.pages.dev, captured on 1 January 2027, at desktop and phone width. The site is designed phone-first, so the desktop picture shows it in its two-column layout and the phone picture shows the single column it was built for.
+
 ## What it does
 
 - **The whole menu on one page**, split into sections (juices, cocktails, milkshakes, ice cream and the rest), each item with its M and L sizes and prices.
