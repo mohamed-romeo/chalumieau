@@ -2,7 +2,9 @@
 
 The electronic menu for Chalumieau (شاليمو), a juice and dessert place: one page, Arabic and right to left, built for a phone.
 
-Live: https://chalumieau.pages.dev - no-cart version: https://chalumieau-readonly.pages.dev
+## Live
+
+https://chalumieau.pages.dev - no-cart version: https://chalumieau-readonly.pages.dev
 
 ## Screenshots
 
@@ -21,7 +23,7 @@ Both are the live menu at https://chalumieau.pages.dev, captured on 1 January 20
 - **Installable and offline.** It is a PWA: a manifest, a service worker that caches the page and its assets, and it opens and works with no network once installed.
 - **A no-cart version.** The read-only build is the same menu without the cart or the order step, for a screen in the shop or a customer who only wants to look.
 
-## What is in here
+## Stack
 
 | File | What it is |
 | --- | --- |
@@ -32,13 +34,13 @@ Both are the live menu at https://chalumieau.pages.dev, captured on 1 January 20
 
 There is no build step and no framework. Each HTML file carries its own CSS, its own script and its images inline, so the deployed page is the file itself - open it in a browser and it works.
 
-## Where it came from
+## What is original and what is reconstructed
 
 The two HTML files are the real originals: they were in his Google Drive, saved on 7 December 2026, and they are published here unchanged. The manifest and the service worker are the copies the live site serves, recovered from the deployment because they were not in Drive.
 
 Nothing in this repository was rewritten or reconstructed for publication. The only change is the file layout: the README is new, and the two HTML files keep their original names.
 
-## Limits, stated plainly
+## Known limitations
 
 - The app is one large HTML file per build, which is how it was written. Editing it means editing that file directly; there is no component structure to work in.
 - The two builds are separate files rather than one file with a flag, so a change to the menu has to be made in both to stay in step.
