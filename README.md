@@ -1,6 +1,6 @@
 # Chalumieau menu
 
-The electronic menu for Chalumieau (شاليمو), a juice and dessert place: one page, Arabic and right to left, built for a phone.
+The electronic menu for Chalumieau (Shalimo), a juice and dessert place: one page, Arabic and right to left, built for a phone.
 
 ## Live
 
